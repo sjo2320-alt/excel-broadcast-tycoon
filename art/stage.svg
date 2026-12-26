@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#170f48"/><stop offset=".68" stop-color="#a52bc2"/><stop offset="1" stop-color="#271354"/></linearGradient><pattern id="b" width="52" height="36" patternUnits="userSpaceOnUse"><path fill="#febbef" opacity=".32" d="M4 4h6v6H4zM20 20h4v4h-4z"/></pattern><filter id="g"><feGaussianBlur stdDeviation="10"/></filter><path id="s" d="M400 12L452 122 576 140 487 226 510 345 400 290 290 345 313 226 224 140 348 122Z" fill="none" stroke="#ff83f1" stroke-width="7"/></defs>
+<path fill="url(#a)" d="M0 0H800V450H0Z"/><path fill="url(#b)" d="M0 0H800V360H0Z"/>
+<path fill="#64ddff" opacity=".33" d="M40 0H90L325 400H80ZM760 0H710L475 400H720Z"/><path fill="#ff9bea" opacity=".25" d="M210 0H250L130 400H0ZM590 0H550L670 400H800Z"/>
+<use href="#s" filter="url(#g)" stroke-width="24"/><use href="#s"/>
+<path stroke="#ffa6ee" stroke-width="6" d="M0 321H800M0 339H800"/><ellipse cx="400" cy="395" rx="390" ry="44" stroke="#81f9ff" stroke-width="5" fill="#4d237b"/>
+</svg>
